@@ -9,8 +9,8 @@ import os
 from pathlib import Path
 
 LINE = (
-    "Five more minutes — I swear I'll get up at the next ring, "
-    "we have already negotiated this twice."
+    "Okay, okay — five more minutes and I swear on this pillow "
+    "I'll become a morning person at the next ring."
 )
 
 
